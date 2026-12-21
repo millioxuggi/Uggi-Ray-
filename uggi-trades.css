@@ -20,7 +20,6 @@
 .trades-cta{padding:3.5rem 1.2rem;text-align:center;background:linear-gradient(110deg,#0b3470,#09204c 55%,#0c4563);border-top:1px solid #236b91}.trades-cta p:not(.eyebrow){color:#d2e1f5}.trades-footer-note{font-size:.8rem;color:#b2c2d8;margin-top:1.5rem}
 @media(max-width:900px){.trades-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.trades-hero{grid-template-columns:1fr;gap:1.3rem}.trades-hero-art{min-height:300px}}
 @media(max-width:560px){.trades-hero{padding:2.2rem 1.1rem 1.5rem;min-height:0}.trades-hero-art{min-height:225px;border-radius:20px;background-position:center}.trades-grid{grid-template-columns:1fr;padding:0 1rem}.trades-card{min-height:0}.trades-how{margin:0 1rem 3rem;padding:1.3rem}.trades-how ol{grid-template-columns:1fr}.trades-intro{padding-top:3rem}.trades-actions .btn{width:100%;text-align:center}.trades-lead{font-size:1rem}}
-
 /* =====================================
    UGGI TRADES — GLOBAL NETWORK ARTWORK
    Independent visual override
