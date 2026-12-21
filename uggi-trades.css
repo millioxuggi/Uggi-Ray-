@@ -6,7 +6,7 @@
 .trades-hero h2{font-size:clamp(1.5rem,3vw,2.3rem);margin:.7rem 0}.trades-lead{max-width:570px;color:#e0ebff;font-size:1.1rem;line-height:1.7}
 .trades-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0}.trades-outline{border:1px solid #65dff2;color:white;background:#ffffff0d}.trades-note{font-size:.82rem;color:#b9d1f1}
 /* Replaces the temporary arrow/orbit graphic with the new global trade artwork. */
-.trades-hero-art{position:relative;min-height:350px;border:1px solid #3adcf5;border-radius:28px;overflow:hidden;background:#061633 url(uggi-trades-global-network.png') center center/cover no-repeat;box-shadow:0 22px 65px #0008,0 0 35px #16bce955;isolation:isolate}
+.trades-hero-art{position:relative;min-height:350px;border:1px solid #3adcf5;border-radius:28px;overflow:hidden;background: #061633 url("uggi-trades-global-network.png") center center / cover no-repeat;box-shadow:0 22px 65px #0008,0 0 35px #16bce955;isolation:isolate}
 .trades-hero-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#06163322,#06163300 45%,#06163318);pointer-events:none}
 .trades-hero-art .orbit,.trades-hero-art .trade-symbol,.trades-hero-art .floating-chip{display:none!important}
 .trades-intro{max-width:850px;margin:auto;padding:3.5rem 1.3rem 1.5rem;text-align:center}.trades-intro .eyebrow{color:#ffd34e!important}.trades-intro h2,.trades-how h2,.trades-cta h2{font-size:clamp(1.7rem,4vw,2.6rem);margin:.5rem 0}.trades-intro>p:last-child{color:#cbd9ef;line-height:1.7}
@@ -24,7 +24,6 @@
    UGGI TRADES — GLOBAL NETWORK ARTWORK
    Independent visual override
 ===================================== */
-
 .trades-hero-art {
   position: relative !important;
   width: 100%;
